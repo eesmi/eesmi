@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm a Data Analytics Specialist 👋
 
-<!--
-**eesmi/eesmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+- 🎓 **Education:** B.S. in Computer Science (Graduated 2021)
+- 🚀 **Current Focus:** Bridging foundational computer science logic with advanced data analytics and statistical modeling.
+- 🎯 **Goal:** Preparing for STEM graduate research and Data Analytics applications at UNLV.
 
-Here are some ideas to get you started:
+### Technical Skillset
+- 💻 **Languages:** SQL, Python, Java
+- 📊 **Data Science Ecosystem:** Pandas, NumPy
+- 🛠️ **Tools & Databases:** Git, GitHub, SQLite, PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Portfolio Projects
+- 📁 **[ecommerce-data-pipeline](https://github.com):** An automated pipeline extracting raw SQL transactions into structured Python Pandas data structures for business intelligence.
