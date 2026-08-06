@@ -1,7 +1,7 @@
 # Hi there, I'm a Data Analytics Specialist 👋
 
 ### About Me
-- 🎓 **Education:** B.S. in Computer Science (Graduated 2021)
+- 🎓 **Education:** B.S. in Computer Science (Graduated 2022)
 - 🚀 **Current Focus:** Bridging foundational computer science logic with advanced data analytics and statistical modeling.
 - 🎯 **Goal:** Preparing for STEM graduate research and Data Analytics applications at UNLV.
 
